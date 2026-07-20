@@ -1,0 +1,5 @@
+ultralytics
+opencv-python
+numpy
+simpleaudio  # optional: improves non-blocking alert playback
+playsound    # optional fallback
